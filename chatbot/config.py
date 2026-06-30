@@ -1,0 +1,14 @@
+# Constant and configuration
+
+MY_NAME = "Vinay"
+
+CHROME_ICON = (860,754)
+
+CHAT_START = (517,163)
+CHAT_END = (1305,657)
+
+MESSAGE_BOX = (592,690)
+
+DESELECT = (1278,623)
+
+POLLING_DELAY = 10
