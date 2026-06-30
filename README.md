@@ -59,7 +59,7 @@ WhatsApp-ChatBot/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/WhatsApp-ChatBot.git
+git clone https://github.com/VinayPal17/WhatsApp-ChatBot.git
 ```
 
 ### 2. Move into the project
